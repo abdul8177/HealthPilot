@@ -1,5 +1,4 @@
-# app/db/models.py
-from sqlalchemy import Column, Integer, String, Float, DateTime, ForeignKey
+from sqlalchemy import Column, Integer, String, Float, DateTime
 from app.db.session import Base
 
 class GlucoseLog(Base):

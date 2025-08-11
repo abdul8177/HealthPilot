@@ -1,1 +1,15 @@
 chainlit
+langgraph
+sqlalchemy
+pandas
+docling
+qdrant-client
+uvicorn
+fastapi
+python-dotenv
+sentence-transformers
+huggingface-hub
+openai
+pydantic
+alembic
+psycopg2-binary
